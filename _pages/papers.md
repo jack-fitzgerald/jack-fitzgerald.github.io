@@ -194,6 +194,15 @@ Circulated only amongst co-authors at this stage.
 
 </small><br><br/></div>
 
+**Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). 2026. <br/>
+<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> ] </small>
+
+<div id="gdri-jpem" style="display: none; text-align: justify; line-height: 1.2" ><small>
+
+Circulated only amongst co-authors at this stage.
+
+</small><br><br/></div>
+
 **Manipulation Tests in Regression Discontinuity Design: The Need for Equivalence Testing**. [<i>MetaArXiv</i>](https://doi.org/10.31222/osf.io/2dgrp_v1), 2025. <br/>
 <small>[ <a href="#/" onclick="visib('rdd-equiv')">Abstract</a> | [Draft](https://doi.org/10.31222/osf.io/2dgrp_v1) | [R Package](https://doi.org/10.32614/CRAN.package.eqtesting) | [Stata Command](https://github.com/jack-fitzgerald/lddtest) | [Python Package](https://github.com/leostimpfle/lddtest) (created by [Leo Stimpfle](https://www.ugent.be/eb/accountancy-fiscaliteit/en/research/corpfin/team/stimpfle.htm)) | [Institute for Replication Discussion Paper (Older Version)](https://hdl.handle.net/10419/300277) | [Slides](https://jack-fitzgerald.github.io/files/CDSM24_Slides.pdf) | [Twitter/X Thread](https://threadreaderapp.com/thread/1815334145091920105.html) ] </small>
 
