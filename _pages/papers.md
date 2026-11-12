@@ -176,6 +176,15 @@ Recent literature shows that when regression models are estimated on variables t
 
 </small><br><br/></div>
 
+**Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). 2026. <br/>
+<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> ] </small>
+
+<div id="gdri-jpem" style="display: none; text-align: justify; line-height: 1.2" ><small>
+
+Generative AI is improving rapidly, but evidence on whether these advances translate into broad productivity gains across skill levels remains limited. We studied access to 2025-2026 generative AI among 276 researchers, ranging from undergraduates to senior academics, during a seven-hour research assignment spanning economics, political science, psychology, and management. Participants reproduced published results, searched for errors, proposed additional analyses, and wrote referee reports. AI assistance increased successful reproduction, the discovery of verified errors, the production of expert-approved robustness checks, and the quality of referee reports. The gains span computational and written work. The results contrast with our 2024 experiment, in which AI-assisted teams performed similarly to human-only teams on most outcomes ([Brodeur et al. 2026](https://doi.org/10.1073/pnas.2524747123)). The studies, however, differed in participant composition, whether participants worked in teams or individually, and other procedures. Generative AI assistance now appears capable of raising productivity across much of the expertise ladder and across multiple dimensions of scientific work.
+
+</small><br><br/></div>
+
 **The Effect of Data Access on Pre-Analysis Plans: Evidence from a Many-Analyst Study on the Daughters Hypothesis** (with [David Albrecht](https://da-lbrecht.github.io/) et al). 2026. <br/>
 <small>[ <a href="#/" onclick="visib('manydaughters')">Abstract</a> | [Project Website](https://www.manydaughters.com/)] </small>
 
@@ -189,15 +198,6 @@ Circulated only amongst co-authors at this stage.
 <small>[ <a href="#/" onclick="visib('2ndmeta')">Abstract</a> ] </small>
 
 <div id="2ndmeta" style="display: none; text-align: justify; line-height: 1.2" ><small>
-
-Circulated only amongst co-authors at this stage.
-
-</small><br><br/></div>
-
-**Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). 2026. <br/>
-<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> ] </small>
-
-<div id="gdri-jpem" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
 Circulated only amongst co-authors at this stage.
 
