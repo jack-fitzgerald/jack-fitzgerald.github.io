@@ -34,4 +34,4 @@ Podcast on my experience publishing [a replication with PNAS](https://www.pnas.o
 **Economische Statistische Berichten** <br/>
 <small>[ [Interview](https://esb.nu/we-moeten-vaker-toegeven-dat-er-niks-te-concluderen-valt/) ] </small>
 
-Dutch-language interview on ["The Need for Equivalence Testing in Economics"](https://jack-fitzgerald.github.io/files/The_Need_for_Equivalence_Testing_in_Economics.pdf) with Koen Schreuder of Economische Statistische Berichten's editorial section.
+Dutch-language interview on ["The Need for Equivalence Testing in Economics"](https://doi.org/10.31222/osf.io/d7sqr_v3) with Koen Schreuder of Economische Statistische Berichten's editorial section.
