@@ -4,6 +4,11 @@ title: "Media"
 permalink: /media/
 author_profile: true
 ---
+**METRICS International Forum** <br/>
+<small>[ [Channel](https://www.youtube.com/@meta-researchinnovationcen4404) ] </small>
+
+I currently moderate the METRICS International Forum, a biweekly metascience seminar hosted by the Meta-Research Innovation Center at Stanford. Recordings of talks are posted on our YouTube channel.
+
 **ODISSEI Podcast** <br/>
 <small>[ [Link](https://odissei.transistor.fm/episodes/the-replication-games-with-jack-fitzgerald) ] </small>
 
