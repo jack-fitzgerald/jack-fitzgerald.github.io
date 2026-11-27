@@ -194,7 +194,7 @@ Circulated only amongst co-authors at this stage.
 
 </small><br><br/></div>
 
-**Reproducible and Robust by Design: The Reproducibility and Robustness of Social Science Research by Method and Field** (with [Nikolai Cook](https://sites.google.com/site/nikolaimcook/home) et al). 2026. <br/>
+**Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles** (with [Nikolai Cook](https://sites.google.com/site/nikolaimcook/home) et al). 2026. <br/>
 <small>[ <a href="#/" onclick="visib('2ndmeta')">Abstract</a> ] </small>
 
 <div id="2ndmeta" style="display: none; text-align: justify; line-height: 1.2" ><small>
