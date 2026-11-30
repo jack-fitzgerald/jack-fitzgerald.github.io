@@ -49,7 +49,7 @@ Wolfowicz et al. (2023, <i>Nature Human Behaviour</i>) find that more arrests an
 </small><br><br/></div>
 
 **AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science** (with [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home) et al). [<i>Proceedings of the National Academy of Sciences</i>](https://doi.org/10.1073/pnas.2524747123) 123(22), e2524747123, 2026. <br/>
-<small>[ <a href="#/" onclick="visib('AI')">Abstract</a> [Article](https://doi.org/10.1073/pnas.2524747123) | [Institute for Replication Discussion Paper](https://www.econstor.eu/bitstream/10419/308508/1/I4R-DP195.pdf) | [Replication Data, Code, and Pre-Analysis Plan](https://osf.io/sz2g8/) ] </small>
+<small>[ <a href="#/" onclick="visib('AI')">Abstract</a> | [Article](https://doi.org/10.1073/pnas.2524747123) | [Institute for Replication Discussion Paper](https://www.econstor.eu/bitstream/10419/308508/1/I4R-DP195.pdf) | [Replication Data, Code, and Pre-Analysis Plan](https://osf.io/sz2g8/) ] </small>
 
 <div id="AI" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
