@@ -119,6 +119,15 @@ The social sciences are experiencing a renaissance in open science, with mass re
 # <center> Invited Submissions and Resubmissions </center>
 - - -
 
+**Which Businesses Answer Surveys? Evidence from Dutch Administrative Data**. [<i>SocArXiv</i>](https://doi.org/10.31235/osf.io/zufw2_v1). Revise & resubmit, *Survey Research Methods*. 2026. <br/>
+<small>[ <a href="#/" onclick="visib('LISA')">Abstract</a> | [Draft](https://doi.org/10.31235/osf.io/zufw2_v1) | [Code and Data Access Instructions](https://doi.org/10.17605/OSF.IO/9S57M) | [AsCollected Registration](https://ascollected.org/G4V_I9I) | [X/Bluesky Thread](https://threadreaderapp.com/thread/2049886218872074441.html) ] </small>
+
+<div id="LISA" style="display: none; text-align: justify; line-height: 1.2" ><small>
+
+I leverage a unique administrative register covering the universe of establishments in the Netherlands to examine how characteristics differ between establishments that do and do not respond to business surveys. Only 19% of Dutch establishments responded to regional business surveys in 2022. Responsive establishments employ fewer people, and exhibit higher parttime employment rates, than unresponsive establishments. Sectoral response rates vary by up to 32 percentage points. Enterprises registered to residential addresses comprise over 70% of establishments, yet exhibit response rates 18 percentage points lower than an average office. However, controlling for contact probability reveals that the majority of sectoral and occupational variation in response rates can be traced back to differences in contact probability rather than responsiveness. These findings highlight challenges in the representativeness and generalizability of business survey data, as well as opportunities to improve the design of business surveys.
+
+</small><br><br/></div>
+
 **Reproducibility and Robustness of Nature Human Behaviour Papers in 2022-2024** (with [Lenka Fiala](https://www.lenkafiala.com/) et al). Invited submission, *Nature Human Behaviour*, 2026. <br/>
 <small>[ <a href="#/" onclick="visib('nhb')">Abstract</a> | [Project Announcement](https://doi.org/10.1038/s41562-023-01807-2)] </small>
 
@@ -157,15 +166,6 @@ Greene & Shenoy (2022, <i>Management Science</i>) - henceforth GS22 - find that 
 
 # <center> Working Papers </center>
 - - -
-
-**Which Businesses Answer Surveys? Evidence from Dutch Administrative Data**. [<i>SocArXiv</i>](https://doi.org/10.31235/osf.io/zufw2_v1), 2026. Under submission. <br/>
-<small>[ <a href="#/" onclick="visib('LISA')">Abstract</a> | [Draft](https://doi.org/10.31235/osf.io/zufw2_v1) | [Code and Data Access Instructions](https://doi.org/10.17605/OSF.IO/9S57M) | [AsCollected Registration](https://ascollected.org/G4V_I9I) | [X/Bluesky Thread](https://threadreaderapp.com/thread/2049886218872074441.html) ] </small>
-
-<div id="LISA" style="display: none; text-align: justify; line-height: 1.2" ><small>
-
-I leverage a unique administrative register covering the universe of establishments in the Netherlands to examine how characteristics differ between establishments that do and do not respond to business surveys. Only 19% of Dutch establishments responded to regional business surveys in 2022. Responsive establishments employ fewer people, and exhibit higher parttime employment rates, than unresponsive establishments. Sectoral response rates vary by up to 32 percentage points. Enterprises registered to residential addresses comprise over 70% of establishments, yet exhibit response rates 18 percentage points lower than an average office. However, controlling for contact probability reveals that the majority of sectoral and occupational variation in response rates can be traced back to differences in contact probability rather than responsiveness. These findings highlight challenges in the representativeness and generalizability of business survey data, as well as opportunities to improve the design of business surveys.
-
-</small><br><br/></div>
 
 **Non-Robustness in Log-Like Specifications** (with [Joop Adema](https://jopieadema.github.io/), [Lenka Fiala](https://www.lenkafiala.com/), [Essi Kujansuu](https://sites.google.com/view/essi-kujansuu/home), and [David Valenta](https://valenta.dev/)). [<i>MetaArXiv</i>](https://doi.org/10.31222/osf.io/juda7_v2), 2026. Under submission. <br/>
 <small>[ <a href="#/" onclick="visib('log-like')">Abstract</a> | [Draft](https://doi.org/10.31222/osf.io/juda7_v2) | [Institute for Replication Discussion Paper](https://hdl.handle.net/10419/338628) | [Teaching Slides](https://jack-fitzgerald.github.io/files/Log-Like_Teaching_Slides.pdf) | [X/Bluesky Thread: Main](https://threadreaderapp.com/thread/2033677501256405091.html) | [X/Bluesky Thread: Update](https://threadreaderapp.com/thread/2071526165748084927.html) ] </small>
