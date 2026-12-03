@@ -119,7 +119,7 @@ The social sciences are experiencing a renaissance in open science, with mass re
 # <center> Invited Submissions and Resubmissions </center>
 - - -
 
-**Which Businesses Answer Surveys? Evidence from Dutch Administrative Data**. [<i>SocArXiv</i>](https://doi.org/10.31235/osf.io/zufw2_v1). Revise & resubmit, *Survey Research Methods*. 2026. <br/>
+**Which Businesses Answer Surveys? Evidence from Dutch Administrative Data**. [<i>SocArXiv</i>](https://doi.org/10.31235/osf.io/zufw2_v1), 2026. Revise & resubmit, *Survey Research Methods*. <br/>
 <small>[ <a href="#/" onclick="visib('LISA')">Abstract</a> | [Draft](https://doi.org/10.31235/osf.io/zufw2_v1) | [Code and Data Access Instructions](https://doi.org/10.17605/OSF.IO/9S57M) | [AsCollected Registration](https://ascollected.org/G4V_I9I) | [X/Bluesky Thread](https://threadreaderapp.com/thread/2049886218872074441.html) ] </small>
 
 <div id="LISA" style="display: none; text-align: justify; line-height: 1.2" ><small>
