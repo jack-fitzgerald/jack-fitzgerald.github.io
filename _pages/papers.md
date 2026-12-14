@@ -21,6 +21,15 @@ Equivalence testing can provide statistically significant evidence that economic
 # <center> Peer-Reviewed Publications </center>
 - - -
 
+**A Comment on "Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Essi Kujansuu](https://sites.google.com/view/essi-kujansuu/home), [Derek Mikola](https://sites.google.com/view/derekmikola/), [David Valenta](https://valenta.dev/), [Juan P. Aparicio](https://www.posadaaparicio.com/home), [Michael Wiebe](http://michaelwiebe.com), [Matthew D. Webb](https://sites.google.com/site/matthewdwebb/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)) Forthcoming, *Journal of Political Economy: Microeconomics*, 2026. <br/>
+<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> | [Comment (Open Access)](https://doi.org/10.1086/745316) ] </small>
+
+<div id="gdri-jpem" style="display: none; text-align: justify; line-height: 1.2" ><small>
+
+Wang et al. (2024) report that Bangladeshi students randomly given access to lessons on a phone server saw significant learning gains during COVID-19 school closures. We identify three sets of anomalies. First, this experiment shares participants with another experiment conducted simultaneously in the same region, but test scores for the same children systematically differ between the two experiments. Second, test scores for treated participants exhibit enormous jumps immediately after students take their first handful of lessons. Third, numerous documentation inconsistencies cast doubt on the study's data reliability. These anomalies raise serious concerns about the credibility of the reported results.
+
+</small><br><br/></div>
+
 **A Comment on "Improving Women's Mental Health During a Pandemic"**  (with [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home), [Lenka Fiala](https://www.lenkafiala.com/), [Essi Kujansuu](https://sites.google.com/view/essi-kujansuu/home), [David Valenta](https://valenta.dev/), [Ole Røgeberg](https://frischsenteret.no/person-details/page/5/?person_id=olejr), & [Gunther Bensch](https://www.rwi-essen.de/en/rwi/team/person/gunther-bensch)). [<i>Open Science Framework</i>](https://osf.io/s2t6f), 2025. Conditionally accepted, *American Economic Journal: Applied Economics*. <br/>
 <small>[ <a href="#/" onclick="visib('VEA24')">Abstract</a> | [Draft](https://osf.io/s2t6f) | [IZA Discussion Paper](https://www.iza.org/en/publications/dp/17782/a-comment-on-improving-womens-mental-health-during-a-pandemic) | [Institute for Replication Discussion Paper](https://hdl.handle.net/10419/312258) | [Data & Code](https://osf.io/s2t6f) | [Author Statement 1](https://osf.io/b94vw) | [Author Statement 2](https://osf.io/wnf29) | [Media: The Australian](https://www.theaustralian.com.au/education/monash-university-investigates-ethical-concerns-over-renowned-economists-bangladesh-research/news-story/5da23d2be9fa1a45c283389af103297a) ] </small>
 
@@ -74,15 +83,6 @@ Large Language Models (LLMs) such as ChatGPT are transforming how scientists con
 <div id="BEA25" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
 Bonetti et al. (2025, <i>Proceedings of the National Academy of Sciences</i>) find that professional soccer players in Brazil and Sweden exhibit detectable cognitive advantages compared to a sample of Brazilian control participants, and that machine learning models trained on cognitive and personality characteristics can distinguish the professional players from the control participants with 97% accuracy. Analyzing the study's replication data, we find that some of the study's statistical analyses are mischaracterized, and we document potential issues in the sampling of control participants. In light of the latter, we focus on quality differences between professional Swedish players previously analyzed by some of the study's authors. We find that the paper's machine learning models can only distinguish high-quality Swedish professional players from lower-quality players with just 53% average accuracy, near the no-information rate.
-
-</small><br><br/></div>
-
-**A Comment on "Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Essi Kujansuu](https://sites.google.com/view/essi-kujansuu/home), [Derek Mikola](https://sites.google.com/view/derekmikola/), [David Valenta](https://valenta.dev/), [Juan P. Aparicio](https://www.posadaaparicio.com/home), [Michael Wiebe](http://michaelwiebe.com), [Matthew D. Webb](https://sites.google.com/site/matthewdwebb/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)) Accepted, *Journal of Political Economy: Microeconomics*, 2025. <br/>
-<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> | [Draft](https://hdl.handle.net/10419/321368) ] </small>
-
-<div id="gdri-jpem" style="display: none; text-align: justify; line-height: 1.2" ><small>
-
-Wang et al. (2024) report that Bangladeshi students randomly given access to lessons on a phone server saw significant learning gains during COVID-19 school closures. We identify three sets of anomalies. First, this experiment shares participants with another experiment conducted simultaneously in the same region, but test scores for the same children systematically differ between the two experiments. Second, test scores for treated participants exhibit enormous jumps immediately after students take their first handful of lessons. Third, numerous documentation inconsistencies cast doubt on the study's data reliability. These anomalies raise serious concerns about the credibility of the reported results.
 
 </small><br><br/></div>
 
