@@ -22,7 +22,7 @@ Equivalence testing can provide statistically significant evidence that economic
 - - -
 
 **A Comment on "Delivering Remote Learning Using a Low-Tech Solution: Evidence from a Randomized Controlled Trial in Bangladesh"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Essi Kujansuu](https://sites.google.com/view/essi-kujansuu/home), [Derek Mikola](https://sites.google.com/view/derekmikola/), [David Valenta](https://valenta.dev/), [Juan P. Aparicio](https://www.posadaaparicio.com/home), [Michael Wiebe](http://michaelwiebe.com), [Matthew D. Webb](https://sites.google.com/site/matthewdwebb/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)) Forthcoming, *Journal of Political Economy: Microeconomics*, 2026. <br/>
-<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> | [Comment (Open Access)](https://doi.org/10.1086/745316) ] </small>
+<small>[ <a href="#/" onclick="visib('gdri-jpem')">Abstract</a> | [Comment (Open Access)](https://doi.org/10.1086/745316) | [Retraction of Replicated Article](https://doi.org/10.1086/745315) ] </small>
 
 <div id="gdri-jpem" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
