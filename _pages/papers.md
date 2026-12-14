@@ -195,11 +195,11 @@ Circulated only amongst co-authors at this stage.
 </small><br><br/></div>
 
 **Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles** (with [Nikolai Cook](https://sites.google.com/site/nikolaimcook/home) et al). 2026. <br/>
-<small>[ <a href="#/" onclick="visib('2ndmeta')">Abstract</a> ] </small>
+<small>[ <a href="#/" onclick="visib('2ndmeta')">Abstract</a> | [Draft](https://hdl.handle.net/10419/345384) ] </small>
 
 <div id="2ndmeta" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
-Circulated only amongst co-authors at this stage.
+The use of causal identification methods has increased rapidly in recent years in response to a credibility crisis. Despite their importance, little is known about the extent to which the different causal identification methods, particularly those employing randomization, yield credible findings in applied research. This paper documents the reproducibility and robustness of economic and political science research by method and field for 274 published articles. We find that 89% of articles recently published in leading journals are computationally reproducible and that 32% contain a coding error or research inconsistency. Across articles, an average of 70% of originally statistically significant results remain statistically significant when subjected to reasonable alternative research choices. We find substantial variation across fields and identification methods; methods employing randomization exhibit greater robustness than quasi-experimental methods (p = 0.007), with robustness rates ranging from 77% to 89% for experimental methods compared to 66% to 76% for quasi-experimental methods. Using a many-analysts approach, we corroborate this finding and also find that, in our sample, research in quantitative and public economics is relatively more robust than research in macroeconomics, economic history, and development economics. Finally, 249 expert forecasters systematically underestimated the reproducibility of published research, overestimated the presence of coding errors, and forecast (correctly) the greater robustness of methods employing randomization.
 
 </small><br><br/></div>
 
