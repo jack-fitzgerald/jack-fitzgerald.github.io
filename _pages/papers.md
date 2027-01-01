@@ -181,7 +181,7 @@ Recent literature shows that when regression models are estimated on variables t
 
 <div id="pea25" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
-Across three experiments, Philyaw et al. (2025, *Journal of Applied Sport Psychology*) test the hypothesis that athletes' motivation to perform is highest when there is congruence between the athlete's goal orientation and motivational climate. We document data irregularities that threaten the validity of the paper's findings. In particular, there are a substantial number of unexplained duplications and inconsistencies.
+Across three experiments, Philyaw et al. (2025, <i>Journal of Applied Sport Psychology</i>) test the hypothesis that athletes' motivation to perform is highest when there is congruence between the athlete's goal orientation and motivational climate. We document data irregularities that threaten the validity of the paper's findings. In particular, there are a substantial number of unexplained duplications and inconsistencies.
 
 </small><br><br/></div>
 
