@@ -137,7 +137,7 @@ In development.
 
 </small><br><br/></div>
 
-**Mass Reproducibility in Psychological Science** (with [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home) et al). Invited submission, *Psychological Science*, 2026. <br/>
+**Mass Reproducibility in Psychological Science** (with [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home) et al). [*Institute for Replication Discussion Paper* No. 326](https://hdl.handle.net/10419/344024). Invited submission, *Psychological Science*, 2026. <br/>
 <small>[ <a href="#/" onclick="visib('psychsci')">Abstract</a> | [Draft](https://hdl.handle.net/10419/344024) | [Data & Code](https://zenodo.org/records/22713268) ] </small>
 
 <div id="psychsci" style="display: none; text-align: justify; line-height: 1.2" ><small>
@@ -146,7 +146,7 @@ Concerns about the credibility and reproducibility of published findings have mo
 
 </small><br><br/></div>
 
-**Reframing Eating: Drivers, Influences, and Transitions (ReDIET) for a Sustainable Food System** (with [Meike Morren](https://www.meikemorren.com/), [Guido van Koningsbruggen](https://research.vu.nl/en/persons/guido-van-koningsbruggen/), [Angela Johnson](https://research.vu.nl/en/persons/dr-angela-johnson/), & [Kristiaan Kok](https://research.vu.nl/en/persons/kristiaan-kok/)). 2026. Revise & resubmit, <i>Current Opinion in Environmental Sustainability</i>. <br/>
+**Reframing Eating: Drivers, Influences, and Transitions (ReDIET) for a Sustainable Food System** (with [Meike Morren](https://www.meikemorren.com/), [Guido van Koningsbruggen](https://research.vu.nl/en/persons/guido-van-koningsbruggen/), [Angela Johnson](https://research.vu.nl/en/persons/dr-angela-johnson/), & [Kristiaan Kok](https://research.vu.nl/en/persons/kristiaan-kok/)). [<i>PsyArXiv</i>](https://doi.org/10.31234/osf.io/6vkcg_v1), 2026. Revise & resubmit, <i>Current Opinion in Environmental Sustainability</i>. <br/>
 <small>[ <a href="#/" onclick="visib('ReDIET')">Abstract</a> | [Draft](https://doi.org/10.31234/osf.io/6vkcg_v1) ] </small>
 
 <div id="ReDIET" style="display: none; text-align: justify; line-height: 1.2" ><small>
@@ -176,16 +176,16 @@ Recent literature shows that when regression models are estimated on variables t
 
 </small><br><br/></div>
 
-**A Comment on "How do Goal Orientations and Motivational Climate Interact to Affect Short-Term Performance and Self-Confidence in Sport? A Test of the Matching Hypothesis across Three Studies"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Stephanie W. Wang](https://sites.pitt.edu/~swwang/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)). 2026. <br/>
+**A Comment on "How do Goal Orientations and Motivational Climate Interact to Affect Short-Term Performance and Self-Confidence in Sport? A Test of the Matching Hypothesis across Three Studies"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Stephanie W. Wang](https://sites.pitt.edu/~swwang/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)). [<i>Institute for Replication Discussion Paper</i> No. 394](https://hdl.handle.net/10419/345492), 2026. <br/>
 <small>[ <a href="#/" onclick="visib('pea25')">Abstract</a> | [Draft](https://hdl.handle.net/10419/345492) ] </small>
 
 <div id="pea25" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
-Across three experiments, Philyaw et al. (2025, _Journal of Applied Sport Psychology_) test the hypothesis that athletes' motivation to perform is highest when there is congruence between the athlete's goal orientation and motivational climate. We document data irregularities that threaten the validity of the paper's findings. In particular, there are a substantial number of unexplained duplications and inconsistencies.
+Across three experiments, Philyaw et al. (2025, *Journal of Applied Sport Psychology*) test the hypothesis that athletes' motivation to perform is highest when there is congruence between the athlete's goal orientation and motivational climate. We document data irregularities that threaten the validity of the paper's findings. In particular, there are a substantial number of unexplained duplications and inconsistencies.
 
 </small><br><br/></div>
 
-**Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). 2026. <br/>
+**Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). [<i>Institute for Replication Discussion Paper</i> No. 349](https://hdl.handle.net/10419/344893), 2026. <br/>
 <small>[ <a href="#/" onclick="visib('ai-2nd-experiment')">Abstract</a> | [Draft](https://hdl.handle.net/10419/344893) ] </small>
 
 <div id="ai-2nd-experiment" style="display: none; text-align: justify; line-height: 1.2" ><small>
@@ -203,7 +203,7 @@ Circulated only amongst co-authors at this stage.
 
 </small><br><br/></div>
 
-**Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles** (with [Nikolai Cook](https://sites.google.com/site/nikolaimcook/home) et al). 2026. <br/>
+**Reproducibility, Robustness, and Randomization: Evidence from 274 Social Science Articles** (with [Nikolai Cook](https://sites.google.com/site/nikolaimcook/home) et al). [<i>Institute for Replication Discussion Paper</i> No. 364](https://hdl.handle.net/10419/345384), 2026. <br/>
 <small>[ <a href="#/" onclick="visib('2ndmeta')">Abstract</a> | [Draft](https://hdl.handle.net/10419/345384) ] </small>
 
 <div id="2ndmeta" style="display: none; text-align: justify; line-height: 1.2" ><small>
