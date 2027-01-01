@@ -185,7 +185,7 @@ Across three experiments, Philyaw et al. (2025, <i>Journal of Applied Sport Psyc
 
 </small><br><br/></div>
 
-**Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). [<i>Institute for Replication Discussion Paper</i> No. 349](https://hdl.handle.net/10419/344893), 2026. <br/>
+**Generative AI Boosts Productivity across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). [<i>Institute for Replication Discussion Paper</i> No. 349](https://hdl.handle.net/10419/344893), 2026. <br/>
 <small>[ <a href="#/" onclick="visib('ai-2nd-experiment')">Abstract</a> | [Draft](https://hdl.handle.net/10419/344893) ] </small>
 
 <div id="ai-2nd-experiment" style="display: none; text-align: justify; line-height: 1.2" ><small>
