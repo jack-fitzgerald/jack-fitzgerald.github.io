@@ -176,6 +176,15 @@ Recent literature shows that when regression models are estimated on variables t
 
 </small><br><br/></div>
 
+**A Comment on "How do Goal Orientations and Motivational Climate Interact to Affect Short-Term Performance and Self-Confidence in Sport? A Test of the Matching Hypothesis across Three Studies"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Stephanie W. Wang](https://sites.pitt.edu/~swwang/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)). 2026. <br/>
+<small>[ <a href="#/" onclick="visib('pea25')">Abstract</a> | [Draft](https://hdl.handle.net/10419/345492) ] </small>
+
+<div id="pea25" style="display: none; text-align: justify; line-height: 1.2" ><small>
+
+Across three experiments, Philyaw et al. (2025) test the hypothesis that athletes' motivation to perform is highest when there is congruence between the athlete's goal orientation and motivational climate. We document data irregularities that threaten the validity of the paper's findings. In particular, there are a substantial number of unexplained duplications and inconsistencies.
+
+</small><br><br/></div>
+
 **Generative AI Boosts Productivity Across the Expertise Ladder** (with [Juan P. Aparicio](https://www.posadaaparicio.com/home) et al). 2026. <br/>
 <small>[ <a href="#/" onclick="visib('ai-2nd-experiment')">Abstract</a> | [Draft](https://hdl.handle.net/10419/344893) ] </small>
 
