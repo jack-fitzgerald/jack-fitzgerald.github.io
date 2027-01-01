@@ -177,7 +177,7 @@ Recent literature shows that when regression models are estimated on variables t
 </small><br><br/></div>
 
 **A Comment on "How do Goal Orientations and Motivational Climate Interact to Affect Short-Term Performance and Self-Confidence in Sport? A Test of the Matching Hypothesis across Three Studies"** (with [Lenka Fiala](https://www.lenkafiala.com/), [Stephanie W. Wang](https://sites.pitt.edu/~swwang/), and [Abel Brodeur](https://sites.google.com/site/abelbrodeur/home)). [<i>Institute for Replication Discussion Paper</i> No. 394](https://hdl.handle.net/10419/345492), 2026. <br/>
-<small>[ <a href="#/" onclick="visib('pea25')">Abstract</a> | [Draft](https://hdl.handle.net/10419/345492) ] </small>
+<small>[ <a href="#/" onclick="visib('pea25')">Abstract</a> | [Draft](https://hdl.handle.net/10419/345492) | [Author Response and Retraction Commitment](https://hdl.handle.net/10419/345493) ] </small>
 
 <div id="pea25" style="display: none; text-align: justify; line-height: 1.2" ><small>
 
